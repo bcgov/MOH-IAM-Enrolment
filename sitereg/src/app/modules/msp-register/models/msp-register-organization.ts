@@ -17,7 +17,6 @@ export class MspRegisterOrganization extends GenerateForm<IMspOrganization>
     province: ctFormControlString = null;
     postalCode: ctFormControlString = null;
     thirdParty: ctFormControlBoolean = null;
-    blueCross: ctFormControlBoolean = null;
     administeringFor: ctFormControlString = null;
     suite: ctFormControlString = null;
     addressLookup: ctFormControlString = null;
@@ -45,7 +44,6 @@ export class MspRegisterOrganization extends GenerateForm<IMspOrganization>
                 Validators.maxLength(6),
                 postalCodeValidator(),
             ],
-            blueCross: [required],
             thirdParty: [required],
             // organizationNumber: [
             //     Validators.minLength(8),
@@ -82,7 +80,6 @@ export class MspRegisterOrganization extends GenerateForm<IMspOrganization>
             this.thirdParty = true;
             this.administeringFor = 'Employees';
             this.organizationNumber = '12345678';
-            this.blueCross = true;
         }
     }
 

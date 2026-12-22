@@ -13,5 +13,4 @@ export interface IMspOrganization {
     thirdParty: boolean | FormControl;
     administeringFor: string | FormControl;
     organizationNumber: string | FormControl;
-    blueCross: boolean | FormControl;
 }

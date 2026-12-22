@@ -136,7 +136,6 @@ export const organization: IMspOrganization = {
     postalCode: 'R2Q 6B0',
     thirdParty: true,
     organizationNumber: '1234567',
-    blueCross: true,
     administeringFor: 'E',
 };
 

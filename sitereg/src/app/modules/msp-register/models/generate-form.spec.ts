@@ -28,7 +28,6 @@ describe('GenerateForm', () => {
             'province',
             'postalCode',
             'thirdParty',
-            'blueCross',
             'administeringFor',
         ];
         const required = Validators.required;
@@ -41,7 +40,6 @@ describe('GenerateForm', () => {
                 city: [required, minLength(), maxLength(25)],
                 province: [required, minLength(), maxLength(100)],
                 postalCode: [required, maxLength(6), postalCodeValidator()],
-                blueCross: [required],
                 administeringFor: [required],
             };
         }

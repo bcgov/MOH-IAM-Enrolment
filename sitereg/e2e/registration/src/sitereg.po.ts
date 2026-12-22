@@ -165,7 +165,6 @@ export class OrganizationPage extends BaseSiteRegTestPage {
         this.scrollDown();
         this.clickOptionJSON('thirdParty', json.thirdParty.toString());
         this.fillOrgNum();
-        this.clickOptionJSON('blueCross', json.blueCross.toString());
         this.checkSnapshot('Organization', 1);
         this.continue();
     }

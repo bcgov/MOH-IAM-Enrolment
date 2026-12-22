@@ -10,7 +10,6 @@
   , "administeringFor"  : "Employees"
   , "thirdParty"        : true
   , "orgNum"            : 15685800
-  , "blueCross"         : true
   }
 , "signingAuthorityPage" :
   { "title"            : "Mr."

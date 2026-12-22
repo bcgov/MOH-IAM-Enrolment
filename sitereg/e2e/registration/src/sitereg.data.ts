@@ -22,7 +22,6 @@ export class FakeDataSiteReg {
                 min: 10000000,
                 max: 99999999
             }),
-            blueCross: true
         };
     }
 
@@ -70,7 +69,6 @@ export class FakeDataSiteReg {
             postal: 'A1A1A1',
             thirdParty: true,
             orgNum: 99999999,
-            blueCross: true
         };
     }
 
@@ -124,7 +122,6 @@ export interface OrganizationPageTest {
   postal: string;
   thirdParty: boolean;
   orgNum: number;
-  blueCross: boolean;
 }
 
 export interface SigningAuthorityPageTest {
