@@ -26,7 +26,7 @@
       </div>
 
       <div class="row col-md-8 ">
-        <p>THIS AGREEMENT is made between <b>Her Majesty the Queen in right of the Province of British Columbia, as
+        <p>THIS AGREEMENT is made between <b>His Majesty the King in right of the Province of British Columbia, as
             represented by the Minister of Health</b> (the "<b>Province</b>") and <b>{{organization.name}}</b> (the
           "<b>Applicant</b>") and witnesses that, for good and valuable
           consideration (the receipt and sufficiency of which is hereby acknowledged), the Parties agree as follows:
@@ -40,13 +40,14 @@
               <ul style="list-style: none;" class="ml-1">
                 <li>(a) this page (the "Cover Sheet"), and</li>
                 <li>(b) the "MSP Direct Access Terms and Conditions” available online at: <br/>
-                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www2.gov.bc.ca/assets/gov/health/forms/mspdirecttermsandconditions.pdf"
-                    target="_blank">https://www2.gov.bc.ca/assets/gov/health/forms/mspdirecttermsandconditions.pdf</a>,
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                  <a href="https://www2.gov.bc.ca/assets/gov/health/forms/mspdirecttermsandconditions.pdf"
+                    target="_blank">
+                    https://www2.gov.bc.ca/assets/gov/health/forms/mspdirecttermsandconditions.pdf
+                  </a>
+                  , (the "MSP Direct Access Terms and Conditions”)
                 </li>
               </ul>
-              all of the terms and conditions of which are binding upon the Province and Applicant upon execution of
-              this
-              Cover Sheet by both Parties.
             </div>
           </li>
           <!--2 signing authority-->
@@ -91,24 +92,11 @@
                     Administrator or User.</span>
                 </li>
                 <li>
-                  <span class="selectedOption"> {{ organization.blueCross ? "&#10003;": "&#9634;"  }} </span>
-                  <span for="checkPacificBlueCross" class="label-right mb-2" title="" (click)="navigateTo('organization');">
-                    The Applicant will Administer MSP using software supported by Pacific Blue Cross.
-                  </span>
-                </li>
-                <li>
                   <div title="" (click)="navigateTo('group-numbers');">
                     <span> {{ organization.thirdParty? "&#10003;": "&#9634;" }} </span>
                     <span for="checkMspApplicantBehalf" class="label-right mb-2">
                       The following organization will Administer MSP on the Applicant's behalf:
                     </span>
-                    <!-- <span *ngIf="!isValidGroups()"> No Group Numbers specified. </span>
-                <table *ngIf="isValidGroups()" class="list-table">
-                  <tr *ngFor="let g of groupsMSP" class="aggrement-table">
-                    <td class="column-label">{{ (g.thirdParty) ? "3rd Party Organization Number" : ""  }}</td>
-                    <td class="aggrement-table">{{g.groupNumber}} </td>
-                  </tr>                  
-                </table> -->
                     <!-- Updates: Here only Organization Number from Organization Page will be displayed and only in case 
                 if third party answer is Yes -->
                     <table *ngIf="organization.thirdParty" class="list-table">
@@ -129,7 +117,7 @@
             <ul class="list-no-bullets" title="" (click)="navigateTo('signing-authority');">
               <li class="li-inline">
                 <span>
-                  {{ (signingAuthority.administeringFor && signingAuthority.administeringFor.includes('Employees'))? "&#10003;": "&#9634;" }}
+                  {{ (signingAuthority.administeringFor && signingAuthority.administeringFor.includes('Employees'))? '✓' : '▢' }}
                 </span>
                 <span class="label-right">
                   Employees
@@ -137,7 +125,7 @@
               </li>
               <li class="li-inline">
                 <span>
-                  {{ (signingAuthority.administeringFor && signingAuthority.administeringFor.includes('International Students') )? "&#10003;": "&#9634;" }}
+                  {{ (signingAuthority.administeringFor && signingAuthority.administeringFor.includes('International Students') )? '✓' : '▢' }}
                 </span>
                 <span class="label-right">
                   International Students
@@ -145,7 +133,7 @@
               </li>
               <li class="li-inline">
                 <span>
-                  {{ (signingAuthority.administeringFor && signingAuthority.administeringFor.includes('Other') )? "&#10003;": "&#9634;" }}
+                  {{ (signingAuthority.administeringFor && signingAuthority.administeringFor.includes('Other') )? '✓' : '▢' }}
                 </span>
                 <span class="label-right">
                   Other (requires further approval)
@@ -155,17 +143,11 @@
           </li>
           <!--5 statement-->
           <li class="aggrement-li">
-            The Applicant agrees with and represents and warrants to the Province that it has read, understood and
-            agreed
-            to the terms and conditions of this Agreement, including this Cover Sheet and the Access Terms and
-            Conditions,
-            and that this Agreement has been executed by a duly authorized signatory of the Applicant, and is a binding
-            agreement of the Applicant.
-          </li>
-          <!--6-->
-          <li class="aggrement-li">
-            This Agreement may be executed in counterparts, which when taken together will constitute one and the same
-            agreement.
+            Applicant represents and warrants to the Province that it has read, understood and agreed 
+            to the terms and conditions of the Agreement, including this Cover Sheet and the MSP Direct 
+            Terms and Conditions, and that the Agreement has been legally and properly executed by, or 
+            on behalf of, Applicant and is legally binding upon and enforceable against Applicant in 
+            accordance with its terms.
           </li>
         </ol>
 
@@ -180,12 +162,13 @@
       </div>
 
       <div class="row ml-1 pl-0 mt-1 mb-1">
-        <span   class="col-auto ml-8" *ngIf="isWebEnabled===true">
+        <span class="col-auto ml-8" *ngIf="isWebEnabled===true">
           <input type="checkbox" name="consent" formControlName="consent" id="consent" tabindex="0"
             [value]="true">&nbsp;
           <label (click)="toggleConsent()" class="col-md-8" for="consent">
-            I, {{signingAuthority.firstName}} {{signingAuthority.lastName}}, have read, understood and agreed to the
-            terms and conditions of this Agreement, including this Cover Sheet and the Access Terms and Conditions.
+            I, {{signingAuthority.firstName}} {{signingAuthority.lastName}}, have read, understood 
+            and agreed to the terms and conditions of the Agreement, including this Cover Sheet 
+            and the MSP Direct Terms and Conditions, and agree to them on behalf of the Applicant.
           </label>
         </span>
       </div>

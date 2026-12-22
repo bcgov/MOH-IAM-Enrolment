@@ -86,14 +86,6 @@
     </div>
     <div class="row">
       <div class='col-md-3'>
-        Blue Cross:
-      </div>
-      <div class='col-md-5'>
-        {{ mapBooleantoYesNo(mspRegisterStateSvc.organization.blueCross) }}
-      </div>
-    </div>
-    <div class="row">
-      <div class='col-md-3'>
         Access Requested:
       </div>
       <div class='col-md-5'>

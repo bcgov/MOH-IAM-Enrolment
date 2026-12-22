@@ -90,7 +90,6 @@ export interface OrgInformationDefProperties {
     province: PuneHedgehog;
     postalCode: AaFaxNum;
     contractingOut: ContractingOut;
-    blueCross: AaFaxNum;
     orgSpg: AaFaxNum;
 }
 
@@ -418,7 +417,6 @@ function transform(valc: any, typc: any, getProps: any): any {
                     js: 'contractingOut',
                     typ: r('ContractingOut'),
                 },
-                { json: 'blue_cross', js: 'blueCross', typ: r('AaFaxNum') },
                 { json: 'org_spg', js: 'orgSpg', typ: r('AaFaxNum') },
             ],
             false

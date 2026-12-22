@@ -37,18 +37,13 @@ export interface IUserDef extends ICoreUserMspDef {
 
 export interface IOrgInformationDef {
     org_name: string;
-
     street_num: string;
     street_name: string;
     city: string;
     province: string;
     postal_code: string;
-
-    blue_cross: string;
     org_spg: string;
-
     contracting_out: IContractingOut;
-
     org_num?: string;
     suite_num?: string;
     address_2?: string;

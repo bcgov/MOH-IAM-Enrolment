@@ -47,6 +47,7 @@ export class MspRegisterAuthorizeComponent implements OnInit {
     userFgs: FormGroup[];
     validFormControl: () => boolean;
     groupsMSP: IMspGroup[] = this.getGroupsInfo();
+    checkMark = '\u2713';
 
     public get environment(): any {
         return environment;

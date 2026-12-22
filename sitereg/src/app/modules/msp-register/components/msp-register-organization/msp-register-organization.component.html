@@ -10,7 +10,7 @@
     computer or device you are using until you close the web browser or submit your application.</p>
   <p><strong>Information in this application is collected by the Ministry of Health</strong> under section 26(a), (c)
     and (e) of the Freedom of Information and Protection of Privacy Act and will be used to determine eligibility for
-    provincial health care benefits in BC and administer Premium Assistance. Should you have any questions about the
+    provincial health care benefits in BC. Should you have any questions about the
     collection of this personal information please <a
       href="http://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents-contact-us"
       target="_blank">contact Health Insurance BC <i class="fa fa-external-link" aria-hidden="true"></i></a>.</p>
@@ -19,29 +19,14 @@
 <common-page-framework layout="blank">
   <!--  -->
   <h1>Organization</h1>
-  <p class="border-bottom">This request must be submitted by the Organization's Access Administrator or Signing Authority. If you have any
-    trouble using this form, please contact the Ministry of Health Help desk at 1-250-952-1234, Monday to Friday 8:00AM
-    - 4:30PM.
-    <br /> <br />
+  <p>
+    This request must be submitted by the Organization's Access Administrator or Signing Authority.
+    If you have any trouble using this form, please contact Health Insurance BC at HLTH.HnetConnection&#64;gov.bc.ca
+  </p>
+  <p class="border-bottom">
     Enter the information about the <b>Organization</b> applying for access to MSP Direct.
- </p>
+  </p>
   <common-page-section layout="tips">
-      
-    <!-- <aside>
-      This request must be submitted by the Organization's Access Administrator or Signing Authority. If you have any
-      trouble using this form, please contact the Ministry of Health Help desk at 1-250-952-1234, Monday to Friday 8:00AM
-      - 4:30PM.
-      <br /> <br />
-      Enter the information about the <b>Organization</b> applying for access to MSP Direct.
-    </aside> -->
-  
-  <!-- <aside>
-    This request must be submitted by the Organization's Access Administrator or Signing Authority. If you have any
-    trouble using this form, please contact the Ministry of Health Help desk at 1-250-952-1234, Monday to Friday 8:00AM
-    - 4:30PM.
-    <br /> <br />
-    Enter the information about the <b>Organization</b> applying for access to MSP Direct.
-  </aside> -->
   <div *ngIf="fg">
     <!-- TODO - This form should be replaced with OrganizationFormComponent -->
     <form [formGroup]="fg">
@@ -176,35 +161,6 @@
               Please enter Organization Number, must be 8 digits only.
             </div>
           </div>
-
-          <!-- Administrating For-->
-          <!-- <div *ngIf="fg.controls.thirdParty.value" class="col-sm-8">
-          <label class="control-label" for="administeringFor">This organization will be adminstering MSP for</label>
-          <select class="form-control" *ngIf="administeringFor | async as administering"
-            formControlName="administeringFor">
-            <option value="" label="-- Select Option --" selected></option>
-            <option *ngFor="let a of administering " [value]="a">{{a}}</option>
-          </select>
-          <div class="text-danger" *ngIf="validFormControl('administeringFor')">
-            Please select a valid option
-          </div>
-        </div> -->
-
-        </div>
-
-        <!-- Question Blue Cross -->
-        <span class="control-label">Are you applying to access MSP Direct through Blue Cross?</span>
-        <br />
-        <div class="md-radio md-radio-inline">
-          <!--No-->
-          <input formControlName="blueCross" type="radio" id="aafalse" tabindex="0" [value]="false">
-          <label for="aafalse">No</label>
-          <!--Yes-->
-          <input formControlName="blueCross" type="radio" name="" id="aatrue" tabindex="0" [value]="true">
-          <label for="aatrue">Yes</label>
-        </div>
-        <div class="text-danger" *ngIf="validFormControl('blueCross')">
-          Please select a valid option
         </div>
       </div>
     </form>
